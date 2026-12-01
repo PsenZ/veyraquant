@@ -1,11 +1,11 @@
 {
  "alerts_sent": 0,
  "cache_hit_rate_pct": 0.0,
- "data_fetch_seconds": 11.1,
- "duration_seconds": 19.38,
+ "data_fetch_seconds": 9.22,
+ "duration_seconds": 17.34,
  "email_sent": true,
  "export_ok": true,
- "finished_at": "2026-11-30T02:08:32.911088+00:00",
+ "finished_at": "2026-12-01T09:31:24.751223+00:00",
  "health_schema_version": 1,
  "intraday_heartbeat": {
   "checked_plans": 3,
@@ -16,9 +16,9 @@
   "started_at": "2026-07-12T14:40:03+00:00",
   "transitions": 1
  },
- "run_id": "2026-11-30T02:08:13.531848+00:00",
+ "run_id": "2026-12-01T09:31:07.411864+00:00",
  "run_kind": "daily",
- "started_at": "2026-11-30T02:08:13.531848+00:00",
+ "started_at": "2026-12-01T09:31:07.411864+00:00",
  "symbols": [
   {
    "data_quality_level": "HIGH",
@@ -45,14 +45,14 @@
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "INTC",
+   "symbol": "QQQ",
    "warnings": 0
   },
   {
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "AMD",
+   "symbol": "INTC",
    "warnings": 0
   },
   {
@@ -66,7 +66,7 @@
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "QQQ",
+   "symbol": "AMD",
    "warnings": 0
   }
  ],
