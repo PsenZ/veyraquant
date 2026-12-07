@@ -1,11 +1,11 @@
 {
  "alerts_sent": 0,
  "cache_hit_rate_pct": 0.0,
- "data_fetch_seconds": 10.06,
- "duration_seconds": 17.14,
+ "data_fetch_seconds": 8.9,
+ "duration_seconds": 14.18,
  "email_sent": true,
  "export_ok": true,
- "finished_at": "2026-12-06T01:51:59.971456+00:00",
+ "finished_at": "2026-12-07T02:01:26.835473+00:00",
  "health_schema_version": 1,
  "intraday_heartbeat": {
   "checked_plans": 3,
@@ -16,9 +16,9 @@
   "started_at": "2026-07-12T14:40:03+00:00",
   "transitions": 1
  },
- "run_id": "2026-12-06T01:51:42.827526+00:00",
+ "run_id": "2026-12-07T02:01:12.652878+00:00",
  "run_kind": "daily",
- "started_at": "2026-12-06T01:51:42.827526+00:00",
+ "started_at": "2026-12-07T02:01:12.652878+00:00",
  "symbols": [
   {
    "data_quality_level": "HIGH",
@@ -52,14 +52,14 @@
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "INTC",
+   "symbol": "QQQ",
    "warnings": 0
   },
   {
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "QQQ",
+   "symbol": "INTC",
    "warnings": 0
   },
   {
