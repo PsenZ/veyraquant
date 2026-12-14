@@ -1,11 +1,11 @@
 {
- "alerts_sent": 1,
+ "alerts_sent": 0,
  "cache_hit_rate_pct": 0.0,
- "data_fetch_seconds": 7.66,
- "duration_seconds": 17.49,
- "email_sent": true,
- "export_ok": true,
- "finished_at": "2026-12-14T09:06:29.086522+00:00",
+ "data_fetch_seconds": 7.99,
+ "duration_seconds": 8.05,
+ "email_sent": false,
+ "export_ok": null,
+ "finished_at": "2026-12-14T09:37:23.232066+00:00",
  "health_schema_version": 1,
  "intraday_heartbeat": {
   "checked_plans": 3,
@@ -16,9 +16,9 @@
   "started_at": "2026-07-12T14:40:03+00:00",
   "transitions": 1
  },
- "run_id": "2026-12-14T09:06:11.596842+00:00",
+ "run_id": "2026-12-14T09:37:15.186790+00:00",
  "run_kind": "daily",
- "started_at": "2026-12-14T09:06:11.596842+00:00",
+ "started_at": "2026-12-14T09:37:15.186790+00:00",
  "symbols": [
   {
    "data_quality_level": "HIGH",
