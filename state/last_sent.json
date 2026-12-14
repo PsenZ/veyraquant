@@ -235,16 +235,16 @@
         "channel": "entry",
         "identity_hash": "dfac5b2ab495",
         "plan": {
-          "entry_zone": "$152.71 - $154.60",
+          "entry_zone": "$144.76 - $146.72",
           "max_loss_pct": 0.5,
-          "position_pct": 5.08,
-          "stop": "$138.54",
-          "targets": "$176.32 / $191.44"
+          "position_pct": 4.64,
+          "stop": "$130.03",
+          "targets": "$169.30 / $185.01"
         },
         "reason": "signal_materially_changed",
-        "score": 100,
-        "sent_at": "2026-09-19T08:46:18.205294+10:00",
-        "signal_hash": "144532347754"
+        "score": 84,
+        "sent_at": "2026-12-14T20:06:11.596751+11:00",
+        "signal_hash": "2bf869364668"
       },
       "pullback_add": {
         "channel": "entry",
@@ -296,8 +296,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-13",
-    "sent_at": "2026-12-13T19:50:49.288890+11:00"
+    "date": "2026-12-14",
+    "sent_at": "2026-12-14T20:06:11.596751+11:00"
   },
   "version": 2
 }
