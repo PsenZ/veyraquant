@@ -61,6 +61,23 @@
         "signal_hash": "eec34c01917e"
       }
     },
+    "INTC": {
+      "breakout_entry": {
+        "channel": "entry",
+        "identity_hash": "636d2c95269d",
+        "plan": {
+          "entry_zone": "$58.59 - $59.64",
+          "max_loss_pct": 0.5,
+          "position_pct": 3.53,
+          "stop": "$50.75",
+          "targets": "$71.66 / $80.03"
+        },
+        "reason": "new_alert",
+        "score": 70,
+        "sent_at": "2026-12-18T10:47:40.107419+11:00",
+        "signal_hash": "137625f4e32f"
+      }
+    },
     "MSFT": {
       "breakout_entry": {
         "plan": {
@@ -111,16 +128,16 @@
         "channel": "entry",
         "identity_hash": "3549302341f4",
         "plan": {
-          "entry_zone": "$10.82 - $10.95",
+          "entry_zone": "$8.15 - $8.24",
           "max_loss_pct": 0.5,
-          "position_pct": 5.17,
-          "stop": "$9.83",
-          "targets": "$12.46 / $13.52"
+          "position_pct": 5.54,
+          "stop": "$7.46",
+          "targets": "$9.31 / $10.04"
         },
         "reason": "signal_materially_changed",
-        "score": 100,
-        "sent_at": "2026-09-23T09:12:36.007033+10:00",
-        "signal_hash": "b9c9f722343b"
+        "score": 80,
+        "sent_at": "2026-12-18T10:47:40.107419+11:00",
+        "signal_hash": "cadd5ee99d34"
       },
       "pullback_add": {
         "channel": "entry",
@@ -296,8 +313,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-17",
-    "sent_at": "2026-12-17T12:33:18.815025+11:00"
+    "date": "2026-12-18",
+    "sent_at": "2026-12-18T10:47:40.107419+11:00"
   },
   "version": 2
 }

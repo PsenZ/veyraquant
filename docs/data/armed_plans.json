@@ -1,3 +1,40 @@
 {
- "plans": []
+ "plans": [
+  {
+   "created_date": "2026-12-17",
+   "entry_high": 8.2424,
+   "entry_low": 8.15,
+   "expires_date": "2026-12-21",
+   "max_loss_pct": 0.5,
+   "note": "Approved as the best-ranked general setup within risk budget.",
+   "plan_kind": "buy",
+   "position_pct": 5.54,
+   "score": 80,
+   "setup_type": "breakout_entry",
+   "status": "armed",
+   "stop_price": 7.4569,
+   "symbol": "NOK",
+   "target1": 9.3052,
+   "target2": 10.0445,
+   "triggered_at": null
+  },
+  {
+   "created_date": "2026-12-17",
+   "entry_high": 59.6356,
+   "entry_low": 58.59,
+   "expires_date": "2026-12-21",
+   "max_loss_pct": 0.5,
+   "note": "Approved as the best-ranked general setup within risk budget.",
+   "plan_kind": "buy",
+   "position_pct": 3.53,
+   "score": 70,
+   "setup_type": "breakout_entry",
+   "status": "armed",
+   "stop_price": 50.7479,
+   "symbol": "INTC",
+   "target1": 71.6602,
+   "target2": 80.0251,
+   "triggered_at": null
+  }
+ ]
 }
