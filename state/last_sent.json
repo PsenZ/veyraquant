@@ -35,16 +35,16 @@
         "channel": "entry",
         "identity_hash": "3d9eb6c00d13",
         "plan": {
-          "entry_zone": "$605.53 - $611.67",
+          "entry_zone": "$507.18 - $516.58",
           "max_loss_pct": 0.5,
-          "position_pct": 6.19,
-          "stop": "$559.47",
-          "targets": "$682.29 / $731.42"
+          "position_pct": 3.4,
+          "stop": "$436.69",
+          "targets": "$624.66 / $699.85"
         },
         "reason": "signal_materially_changed",
-        "score": 85,
-        "sent_at": "2026-10-14T10:49:30.300252+11:00",
-        "signal_hash": "286b378a10c1"
+        "score": 66,
+        "sent_at": "2026-12-18T11:53:29.499630+11:00",
+        "signal_hash": "efbdd118ed71"
       },
       "pullback_add": {
         "channel": "entry",
@@ -135,9 +135,9 @@
           "targets": "$9.31 / $10.04"
         },
         "reason": "signal_materially_changed",
-        "score": 80,
-        "sent_at": "2026-12-18T10:47:40.107419+11:00",
-        "signal_hash": "cadd5ee99d34"
+        "score": 72,
+        "sent_at": "2026-12-18T11:53:29.499630+11:00",
+        "signal_hash": "d4b8c8cb456b"
       },
       "pullback_add": {
         "channel": "entry",
