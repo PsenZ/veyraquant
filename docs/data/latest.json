@@ -1,25 +1,25 @@
 {
- "date": "2026-12-20",
- "dual_time": "Sydney 2026-12-20 10:22 / US Eastern 2026-12-19 18:22",
- "generated_at": "2026-12-20T10:22:07.492652+11:00",
+ "date": "2026-12-21",
+ "dual_time": "Sydney 2026-12-21 10:47 / US Eastern 2026-12-20 18:47",
+ "generated_at": "2026-12-21T10:47:13.750473+11:00",
  "market": {
   "label": "中性震荡",
   "reasons": [
    "VIX 未进入高压区，风险偏好尚可"
   ],
   "risks": [
-   "QQQ 市场过滤数据不足"
+   "SMH 市场过滤数据不足"
   ],
   "score": 14.94,
   "snapshots": {
    "QQQ": {
-    "status": null
+    "last": 677.900024,
+    "perf20": 5.094265,
+    "sma20": 648.339999,
+    "sma50": 678.133
    },
    "SMH": {
-    "last": 470.609985,
-    "perf20": 5.16894,
-    "sma20": 437.469501,
-    "sma50": 487.7398
+    "status": null
    },
    "SPY": {
     "last": 727.390015,
@@ -52,15 +52,18 @@
    "INTC"
   ]
  },
- "portfolio_notes": [],
+ "portfolio_notes": [
+  "INTC deferred after reaching the daily approval limit (3)."
+ ],
  "results": [
   {
-   "action": "WATCH",
+   "action": "BUY_TRIGGER",
    "bear_case": [
-    "No clean execution edge is available right now."
+    "The breakout still needs to hold after entry."
    ],
    "bull_case": [
-    "Price still holds above SMA20, but trend strength needs more proof."
+    "Price still holds above SMA20, but trend strength needs more proof.",
+    "MACD is above signal and the histogram is expanding, showing improving momentum."
    ],
    "contributions": {
     "base": 35.0,
@@ -71,12 +74,12 @@
     "news_sentiment": 2.0,
     "relative_strength_broad": 6.0,
     "relative_strength_sector": 0.0,
-    "sector_resonance": 0.0,
+    "sector_resonance": 3.0,
     "trend": 8.0,
-    "volatility_options": 8.0,
+    "volatility_options": 5.0,
     "volume": 5.0
    },
-   "conviction_level": "low",
+   "conviction_level": "high",
    "data_quality_level": "HIGH",
    "decision_balance": "mixed",
    "evidence": [
@@ -92,7 +95,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -107,7 +110,7 @@
      "source": "technical",
      "text": "MACD is above signal and the histogram is expanding, showing improving momentum.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -122,7 +125,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 56.17
     },
     {
@@ -137,7 +140,7 @@
      "source": "technical",
      "text": "QQQ is outperforming SPY over the last 20 sessions.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 3.15
     },
     {
@@ -152,7 +155,7 @@
      "source": "technical",
      "text": "Volume is modestly above average.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 1.15
     },
     {
@@ -167,29 +170,14 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
-    },
-    {
-     "code": "OPT_IV_LOW",
-     "component": "volatility_options",
-     "confidence": null,
-     "evidence_id": "5b0441682442",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.425705+00:00",
-     "points": 3,
-     "polarity": "info",
-     "source": "options",
-     "text": "Implied volatility is subdued.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.38
     },
     {
      "code": "NEWS_COVERAGE",
      "component": "news_sentiment",
      "confidence": null,
-     "evidence_id": "665a5a4ff9de",
+     "evidence_id": "9bd7c4de1b9f",
      "method": "deterministic_rule",
      "observed_at": null,
      "points": 2,
@@ -197,8 +185,23 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 8
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 7
+    },
+    {
+     "code": "SECTOR_QQQ_TAILWIND",
+     "component": "sector_resonance",
+     "confidence": null,
+     "evidence_id": "a556e05bc189",
+     "method": "deterministic_rule",
+     "observed_at": null,
+     "points": 3,
+     "polarity": "reason",
+     "source": "market",
+     "text": "QQQ remains constructive, which helps growth exposure.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 5.09
     },
     {
      "code": "MARKET_ENV_SCORE",
@@ -212,7 +215,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -227,48 +230,49 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
-   "is_actionable": false,
+   "is_actionable": true,
    "last_price": 677.900024,
    "market_evidence": [
     "QQQ is outperforming SPY over the last 20 sessions.",
-    "VIX 未进入高压区，风险偏好尚可"
+    "QQQ remains constructive, which helps growth exposure."
    ],
    "plan": {
-    "cancel": "Drop below key support or lose relative strength further.",
-    "entry_high": null,
-    "entry_low": null,
-    "entry_zone": "Observation only. No fresh size yet.",
-    "max_loss_pct": 0.0,
-    "position_pct": 0.0,
-    "rr": 0.0,
-    "stop": "NA",
-    "stop_price": null,
-    "target1": null,
-    "target2": null,
-    "targets": "NA",
-    "trigger": "Wait for a cleaner breakout or a healthier pullback reset."
+    "cancel": "Close back below SMA20 or the market filter flips risk-off.",
+    "entry_high": 682.345459,
+    "entry_low": 677.900024,
+    "entry_zone": "$677.90 - $682.35",
+    "max_loss_pct": 0.5,
+    "position_pct": 9.56,
+    "rr": 1.5,
+    "stop": "$644.56",
+    "stop_price": 644.559267,
+    "target1": 733.467954,
+    "target2": 769.031428,
+    "targets": "$733.47 / $769.03",
+    "trigger": "Breakout closes near the 20-day high with intraday volume holding above 1.1x."
    },
-   "portfolio_decision": "watchlist",
-   "portfolio_reason": "Not ready for execution today.",
+   "portfolio_decision": "approved",
+   "portfolio_reason": "Approved as the best-ranked mega growth setup within risk budget.",
    "position_context": "open position, 2.01%, 0.1001 shares, cost $613.94",
    "rank": 1,
-   "rating": "Hold",
+   "rating": "Buy",
    "raw_score": 100.94,
    "reasons": [
     "Price still holds above SMA20, but trend strength needs more proof.",
     "MACD is above signal and the histogram is expanding, showing improving momentum.",
     "RSI remains in a healthy range without obvious overheating.",
     "QQQ is outperforming SPY over the last 20 sessions.",
-    "Volume is modestly above average."
+    "Volume is modestly above average.",
+    "QQQ remains constructive, which helps growth exposure."
    ],
    "risks": [],
    "score": 100,
-   "setup_type": "hold_watch",
-   "signal_type": "持有观察",
+   "setup_type": "breakout_entry",
+   "signal_type": "突破入场",
    "suggested_posture": "hold-context",
    "suppressed_by": [],
    "symbol": "QQQ",
@@ -289,7 +293,7 @@
     "event_risk": 4.0,
     "market_environment": 14.94,
     "momentum": 22.0,
-    "news_sentiment": 10.0,
+    "news_sentiment": 2.0,
     "relative_strength_broad": 6.0,
     "relative_strength_sector": 0.0,
     "sector_resonance": 0.0,
@@ -313,7 +317,7 @@
      "source": "technical",
      "text": "Short moving averages are stacked higher, supporting a trend-following bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -328,7 +332,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -343,7 +347,7 @@
      "source": "technical",
      "text": "MACD is above signal and the histogram is expanding, showing improving momentum.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -358,7 +362,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 62.69
     },
     {
@@ -373,7 +377,7 @@
      "source": "technical",
      "text": "SPCX is outperforming SPY over the last 20 sessions.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 9.31
     },
     {
@@ -388,7 +392,7 @@
      "source": "technical",
      "text": "Volume is running above twice the 5-day average, which improves breakout confirmation.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 2.3
     },
     {
@@ -403,23 +407,23 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
      "code": "OPT_IV_HIGH",
      "component": "volatility_options",
      "confidence": null,
-     "evidence_id": "0b0ae1148a6c",
+     "evidence_id": "af231ba47652",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.448857+00:00",
+     "observed_at": "2026-12-20T23:47:20.114639+00:00",
      "points": -8,
      "polarity": "risk",
      "source": "options",
      "text": "Implied volatility is elevated, pointing to heavier event risk.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.898
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 1.099
     },
     {
      "code": "OPT_PC_SUPPORTIVE",
@@ -427,29 +431,14 @@
      "confidence": null,
      "evidence_id": "5c3943786a08",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.448857+00:00",
+     "observed_at": "2026-12-20T23:47:20.114639+00:00",
      "points": 4,
      "polarity": "reason",
      "source": "options",
      "text": "Put/Call volume is supportive of a more constructive bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 0.26
-    },
-    {
-     "code": "NEWS_SENT_POSITIVE",
-     "component": "news_sentiment",
-     "confidence": null,
-     "evidence_id": "4c62f52b4ca8",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 8,
-     "polarity": "reason",
-     "source": "news",
-     "text": "Headline and social sentiment remain constructive.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.25
     },
     {
      "code": "NEWS_COVERAGE",
@@ -463,7 +452,7 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 8
     },
     {
@@ -472,13 +461,13 @@
      "confidence": null,
      "evidence_id": "3c9bf41fcac4",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.313423+00:00",
+     "observed_at": "2026-12-20T23:47:19.818130+00:00",
      "points": 4,
      "polarity": "info",
      "source": "fundamental",
      "text": "Street consensus leans buy.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": "buy"
     },
     {
@@ -493,7 +482,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -508,7 +497,7 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
@@ -538,7 +527,7 @@
    "position_context": "No open position.",
    "rank": 2,
    "rating": "Buy",
-   "raw_score": 122.94,
+   "raw_score": 114.94,
    "reasons": [
     "Short moving averages are stacked higher, supporting a trend-following bias.",
     "Price still holds above SMA20, but trend strength needs more proof.",
@@ -546,8 +535,7 @@
     "RSI remains in a healthy range without obvious overheating.",
     "SPCX is outperforming SPY over the last 20 sessions.",
     "Volume is running above twice the 5-day average, which improves breakout confirmation.",
-    "Put/Call volume is supportive of a more constructive bias.",
-    "Headline and social sentiment remain constructive."
+    "Put/Call volume is supportive of a more constructive bias."
    ],
    "risks": [
     "Implied volatility is elevated, pointing to heavier event risk."
@@ -575,10 +563,10 @@
     "event_risk": 4.0,
     "market_environment": 14.94,
     "momentum": 16.0,
-    "news_sentiment": 10.0,
+    "news_sentiment": 2.0,
     "relative_strength_broad": 6.0,
-    "relative_strength_sector": 6.0,
-    "sector_resonance": 4.0,
+    "relative_strength_sector": 0.0,
+    "sector_resonance": 0.0,
     "trend": 26.0,
     "volatility_options": -5.0,
     "volume": 10.0
@@ -599,7 +587,7 @@
      "source": "technical",
      "text": "Short moving averages are stacked higher, supporting a trend-following bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -614,7 +602,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -629,7 +617,7 @@
      "source": "technical",
      "text": "Price is still above SMA200, keeping the long-term structure supportive.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -644,7 +632,7 @@
      "source": "technical",
      "text": "MACD above signal without histogram expansion.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -659,7 +647,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 54.7
     },
     {
@@ -674,23 +662,23 @@
      "source": "technical",
      "text": "MU is outperforming SPY over the last 20 sessions.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.85
     },
     {
-     "code": "RS_SECTOR_OUTPERFORM",
+     "code": "RS_SECTOR_UNAVAILABLE",
      "component": "relative_strength_sector",
      "confidence": null,
-     "evidence_id": "c0ea124865f1",
+     "evidence_id": "66cc1a8f7d0a",
      "method": "deterministic_rule",
      "observed_at": null,
-     "points": 6,
-     "polarity": "reason",
+     "points": null,
+     "polarity": "info",
      "source": "market",
-     "text": "MU is leading its sector benchmark SMH over the last 20 sessions.",
+     "text": "Sector benchmark SMH data unavailable; no sector-relative scoring.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 11.62
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
     },
     {
      "code": "VOL_ABOVE_20D",
@@ -704,7 +692,7 @@
      "source": "technical",
      "text": "Volume is clearly above the 20-day average, supporting signal confirmation.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 1.63
     },
     {
@@ -719,7 +707,7 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -734,23 +722,23 @@
      "source": "technical",
      "text": "ATR as a percent of price is elevated, so position size should stay tighter.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 8.05
     },
     {
      "code": "OPT_IV_HIGH",
      "component": "volatility_options",
      "confidence": null,
-     "evidence_id": "ac67cc1e8e18",
+     "evidence_id": "c1ef522dc127",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.487337+00:00",
+     "observed_at": "2026-12-20T23:47:20.639090+00:00",
      "points": -8,
      "polarity": "risk",
      "source": "options",
      "text": "Implied volatility is elevated, pointing to heavier event risk.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.979
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 1.197
     },
     {
      "code": "OPT_PC_SUPPORTIVE",
@@ -758,35 +746,20 @@
      "confidence": null,
      "evidence_id": "63d9214e49fc",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.487337+00:00",
+     "observed_at": "2026-12-20T23:47:20.639090+00:00",
      "points": 4,
      "polarity": "reason",
      "source": "options",
      "text": "Put/Call volume is supportive of a more constructive bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 0.41
-    },
-    {
-     "code": "NEWS_SENT_POSITIVE",
-     "component": "news_sentiment",
-     "confidence": null,
-     "evidence_id": "6be93409c339",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 8,
-     "polarity": "reason",
-     "source": "news",
-     "text": "Headline and social sentiment remain constructive.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.208
     },
     {
      "code": "NEWS_COVERAGE",
      "component": "news_sentiment",
      "confidence": null,
-     "evidence_id": "f814b0150468",
+     "evidence_id": "db381c72353f",
      "method": "deterministic_rule",
      "observed_at": null,
      "points": 2,
@@ -794,23 +767,8 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 6
-    },
-    {
-     "code": "SECTOR_BENCH_STRONG",
-     "component": "sector_resonance",
-     "confidence": null,
-     "evidence_id": "3fd328949f14",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 4,
-     "polarity": "reason",
-     "source": "market",
-     "text": "SMH sector strength is supporting follow-through.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 5.17
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 5
     },
     {
      "code": "FUND_RECO_BUY",
@@ -818,13 +776,13 @@
      "confidence": null,
      "evidence_id": "f823ae828d1e",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.316517+00:00",
+     "observed_at": "2026-12-20T23:47:20.313420+00:00",
      "points": 4,
      "polarity": "info",
      "source": "fundamental",
      "text": "Street consensus leans buy.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": "strong_buy"
     },
     {
@@ -839,7 +797,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -854,7 +812,7 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
@@ -862,7 +820,7 @@
    "last_price": 806.369995,
    "market_evidence": [
     "MU is outperforming SPY over the last 20 sessions.",
-    "MU is leading its sector benchmark SMH over the last 20 sessions."
+    "VIX 未进入高压区，风险偏好尚可"
    ],
    "plan": {
     "cancel": "Drop below key support or lose relative strength further.",
@@ -884,14 +842,13 @@
    "position_context": "No open position.",
    "rank": 3,
    "rating": "Hold",
-   "raw_score": 126.94,
+   "raw_score": 108.94,
    "reasons": [
     "Short moving averages are stacked higher, supporting a trend-following bias.",
     "Price still holds above SMA20, but trend strength needs more proof.",
     "Price is still above SMA200, keeping the long-term structure supportive.",
     "RSI remains in a healthy range without obvious overheating.",
     "MU is outperforming SPY over the last 20 sessions.",
-    "MU is leading its sector benchmark SMH over the last 20 sessions.",
     "Volume is clearly above the 20-day average, supporting signal confirmation.",
     "Put/Call volume is supportive of a more constructive bias."
    ],
@@ -905,325 +862,6 @@
    "suggested_posture": "monitor-only",
    "suppressed_by": [],
    "symbol": "MU",
-   "validation_warnings": []
-  },
-  {
-   "action": "BUY_TRIGGER",
-   "bear_case": [
-    "MACD has rolled under the signal line and momentum is softer.",
-    "Implied volatility is elevated, pointing to heavier event risk."
-   ],
-   "bull_case": [
-    "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
-    "Price is still above SMA200, keeping the long-term structure supportive."
-   ],
-   "contributions": {
-    "base": 35.0,
-    "discipline": -8.0,
-    "event_risk": 0.0,
-    "market_environment": 14.94,
-    "momentum": 4.0,
-    "news_sentiment": 10.0,
-    "relative_strength_broad": 6.0,
-    "relative_strength_sector": 0.0,
-    "sector_resonance": 0.0,
-    "trend": 26.0,
-    "volatility_options": 1.0,
-    "volume": 10.0
-   },
-   "conviction_level": "high",
-   "data_quality_level": "HIGH",
-   "decision_balance": "mixed",
-   "evidence": [
-    {
-     "code": "TREND_ABOVE_SMA20_50",
-     "component": "trend",
-     "confidence": null,
-     "evidence_id": "058f313a6ec5",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 18,
-     "polarity": "reason",
-     "source": "technical",
-     "text": "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": null
-    },
-    {
-     "code": "TREND_ABOVE_SMA200",
-     "component": "trend",
-     "confidence": null,
-     "evidence_id": "531953c628b6",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 8,
-     "polarity": "reason",
-     "source": "technical",
-     "text": "Price is still above SMA200, keeping the long-term structure supportive.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": null
-    },
-    {
-     "code": "MOM_MACD_BELOW_SIGNAL",
-     "component": "momentum",
-     "confidence": null,
-     "evidence_id": "1ed390cfce30",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": -6,
-     "polarity": "risk",
-     "source": "technical",
-     "text": "MACD has rolled under the signal line and momentum is softer.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": null
-    },
-    {
-     "code": "MOM_RSI_HEALTHY",
-     "component": "momentum",
-     "confidence": null,
-     "evidence_id": "9b275f3093de",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 10,
-     "polarity": "reason",
-     "source": "technical",
-     "text": "RSI remains in a healthy range without obvious overheating.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 55.33
-    },
-    {
-     "code": "RS_BROAD_OUTPERFORM",
-     "component": "relative_strength_broad",
-     "confidence": null,
-     "evidence_id": "339d51372b65",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 6,
-     "polarity": "reason",
-     "source": "technical",
-     "text": "TSLA is outperforming SPY over the last 20 sessions.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 3.11
-    },
-    {
-     "code": "VOL_ABOVE_20D",
-     "component": "volume",
-     "confidence": null,
-     "evidence_id": "e45e257057f0",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 10,
-     "polarity": "reason",
-     "source": "technical",
-     "text": "Volume is clearly above the 20-day average, supporting signal confirmation.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 1.52
-    },
-    {
-     "code": "VOLOPT_BASELINE",
-     "component": "volatility_options",
-     "confidence": null,
-     "evidence_id": "78d9ea075a9e",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 5.0,
-     "polarity": "info",
-     "source": "technical",
-     "text": "Volatility/options baseline.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": null
-    },
-    {
-     "code": "OPT_IV_HIGH",
-     "component": "volatility_options",
-     "confidence": null,
-     "evidence_id": "b93009610c14",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.536070+00:00",
-     "points": -8,
-     "polarity": "risk",
-     "source": "options",
-     "text": "Implied volatility is elevated, pointing to heavier event risk.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.857
-    },
-    {
-     "code": "OPT_PC_SUPPORTIVE",
-     "component": "volatility_options",
-     "confidence": null,
-     "evidence_id": "342d58148f8d",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.536070+00:00",
-     "points": 4,
-     "polarity": "reason",
-     "source": "options",
-     "text": "Put/Call volume is supportive of a more constructive bias.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.69
-    },
-    {
-     "code": "NEWS_SENT_POSITIVE",
-     "component": "news_sentiment",
-     "confidence": null,
-     "evidence_id": "118207edc49e",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 8,
-     "polarity": "reason",
-     "source": "news",
-     "text": "Headline and social sentiment remain constructive.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.167
-    },
-    {
-     "code": "NEWS_COVERAGE",
-     "component": "news_sentiment",
-     "confidence": null,
-     "evidence_id": "665a5a4ff9de",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 2,
-     "polarity": "info",
-     "source": "news",
-     "text": "Recent news coverage exists.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 8
-    },
-    {
-     "code": "DISC_EXTENDED_MA5",
-     "component": "discipline",
-     "confidence": null,
-     "evidence_id": "b6e91a0c35c1",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": -8,
-     "polarity": "risk",
-     "source": "technical",
-     "text": "Price is too extended above MA5 and chasing becomes harder to justify.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 5.64
-    },
-    {
-     "code": "FUND_RECO_BUY",
-     "component": "event_risk",
-     "confidence": null,
-     "evidence_id": "3c9bf41fcac4",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.404753+00:00",
-     "points": 4,
-     "polarity": "info",
-     "source": "fundamental",
-     "text": "Street consensus leans buy.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": "buy"
-    },
-    {
-     "code": "FUND_REVENUE_NEGATIVE",
-     "component": "event_risk",
-     "confidence": null,
-     "evidence_id": "2c536a41cb2a",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.404753+00:00",
-     "points": -4,
-     "polarity": "risk",
-     "source": "fundamental",
-     "text": "Revenue growth is negative and the fundamental impulse needs more proof.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": -0.002
-    },
-    {
-     "code": "MARKET_ENV_SCORE",
-     "component": "market_environment",
-     "confidence": null,
-     "evidence_id": "e2a1f8d51d02",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 14.94,
-     "polarity": "info",
-     "source": "market",
-     "text": "Market-environment score (clipped).",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 14.94
-    },
-    {
-     "code": "BASE_SCORE",
-     "component": "base",
-     "confidence": null,
-     "evidence_id": "13397f87dccf",
-     "method": "deterministic_rule",
-     "observed_at": "2026-12-18T00:00:00-05:00",
-     "points": 35.0,
-     "polarity": "info",
-     "source": "technical",
-     "text": "Base score.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": null
-    }
-   ],
-   "is_actionable": true,
-   "last_price": 393.329987,
-   "market_evidence": [
-    "TSLA is outperforming SPY over the last 20 sessions.",
-    "VIX 未进入高压区，风险偏好尚可"
-   ],
-   "plan": {
-    "cancel": "Close back below SMA20 or the market filter flips risk-off.",
-    "entry_high": 397.949914,
-    "entry_low": 393.329987,
-    "entry_zone": "$393.33 - $397.95",
-    "max_loss_pct": 0.5,
-    "position_pct": 5.35,
-    "rr": 1.5,
-    "stop": "$358.68",
-    "stop_price": 358.680529,
-    "target1": 451.079082,
-    "target2": 488.038503,
-    "targets": "$451.08 / $488.04",
-    "trigger": "Breakout closes near the 20-day high with intraday volume holding above 1.1x."
-   },
-   "portfolio_decision": "approved",
-   "portfolio_reason": "Approved as the best-ranked auto growth setup within risk budget.",
-   "position_context": "open position, 35.84%, 3 shares, cost $383.89",
-   "rank": 4,
-   "rating": "Buy",
-   "raw_score": 98.94,
-   "reasons": [
-    "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
-    "Price is still above SMA200, keeping the long-term structure supportive.",
-    "RSI remains in a healthy range without obvious overheating.",
-    "TSLA is outperforming SPY over the last 20 sessions.",
-    "Volume is clearly above the 20-day average, supporting signal confirmation.",
-    "Put/Call volume is supportive of a more constructive bias.",
-    "Headline and social sentiment remain constructive."
-   ],
-   "risks": [
-    "MACD has rolled under the signal line and momentum is softer.",
-    "Implied volatility is elevated, pointing to heavier event risk.",
-    "Price is too extended above MA5 and chasing becomes harder to justify.",
-    "Revenue growth is negative and the fundamental impulse needs more proof."
-   ],
-   "score": 99,
-   "setup_type": "breakout_entry",
-   "signal_type": "突破入场",
-   "suggested_posture": "hold-context",
-   "suppressed_by": [],
-   "symbol": "TSLA",
    "validation_warnings": []
   },
   {
@@ -1265,7 +903,7 @@
      "source": "technical",
      "text": "Short moving averages are stacked higher, supporting a trend-following bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1280,7 +918,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1295,7 +933,7 @@
      "source": "technical",
      "text": "MACD is above signal and the histogram is expanding, showing improving momentum.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1310,7 +948,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 56.68
     },
     {
@@ -1325,7 +963,7 @@
      "source": "technical",
      "text": "NOK is outperforming SPY over the last 20 sessions.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 9.39
     },
     {
@@ -1340,23 +978,23 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
      "code": "OPT_IV_HIGH",
      "component": "volatility_options",
      "confidence": null,
-     "evidence_id": "af04edeab68d",
+     "evidence_id": "4980247cf466",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.541528+00:00",
+     "observed_at": "2026-12-20T23:47:15.871882+00:00",
      "points": -8,
      "polarity": "risk",
      "source": "options",
      "text": "Implied volatility is elevated, pointing to heavier event risk.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 2.333
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 2.561
     },
     {
      "code": "OPT_PC_SUPPORTIVE",
@@ -1364,20 +1002,20 @@
      "confidence": null,
      "evidence_id": "fe9e02ad9625",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.541528+00:00",
+     "observed_at": "2026-12-20T23:47:15.871882+00:00",
      "points": 4,
      "polarity": "reason",
      "source": "options",
      "text": "Put/Call volume is supportive of a more constructive bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 0.2
     },
     {
      "code": "NEWS_COVERAGE",
      "component": "news_sentiment",
      "confidence": null,
-     "evidence_id": "9bd7c4de1b9f",
+     "evidence_id": "665a5a4ff9de",
      "method": "deterministic_rule",
      "observed_at": null,
      "points": 2,
@@ -1385,8 +1023,8 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 7
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 8
     },
     {
      "code": "DISC_EXTENDED_MA5",
@@ -1400,7 +1038,7 @@
      "source": "technical",
      "text": "Price is too extended above MA5 and chasing becomes harder to justify.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 6.7
     },
     {
@@ -1409,13 +1047,13 @@
      "confidence": null,
      "evidence_id": "3c9bf41fcac4",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.426490+00:00",
+     "observed_at": "2026-12-20T23:47:15.504655+00:00",
      "points": 4,
      "polarity": "info",
      "source": "fundamental",
      "text": "Street consensus leans buy.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": "buy"
     },
     {
@@ -1430,7 +1068,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -1445,7 +1083,7 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
@@ -1473,7 +1111,7 @@
    "portfolio_decision": "watchlist",
    "portfolio_reason": "Not ready for execution today.",
    "position_context": "No open position.",
-   "rank": 5,
+   "rank": 4,
    "rating": "Hold",
    "raw_score": 94.94,
    "reasons": [
@@ -1497,6 +1135,325 @@
    "validation_warnings": []
   },
   {
+   "action": "BUY_TRIGGER",
+   "bear_case": [
+    "MACD has rolled under the signal line and momentum is softer.",
+    "Implied volatility is elevated, pointing to heavier event risk."
+   ],
+   "bull_case": [
+    "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
+    "Price is still above SMA200, keeping the long-term structure supportive."
+   ],
+   "contributions": {
+    "base": 35.0,
+    "discipline": -8.0,
+    "event_risk": 0.0,
+    "market_environment": 14.94,
+    "momentum": 4.0,
+    "news_sentiment": 2.0,
+    "relative_strength_broad": 6.0,
+    "relative_strength_sector": 0.0,
+    "sector_resonance": 3.0,
+    "trend": 26.0,
+    "volatility_options": 1.0,
+    "volume": 10.0
+   },
+   "conviction_level": "high",
+   "data_quality_level": "HIGH",
+   "decision_balance": "mixed",
+   "evidence": [
+    {
+     "code": "TREND_ABOVE_SMA20_50",
+     "component": "trend",
+     "confidence": null,
+     "evidence_id": "058f313a6ec5",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 18,
+     "polarity": "reason",
+     "source": "technical",
+     "text": "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
+    },
+    {
+     "code": "TREND_ABOVE_SMA200",
+     "component": "trend",
+     "confidence": null,
+     "evidence_id": "531953c628b6",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 8,
+     "polarity": "reason",
+     "source": "technical",
+     "text": "Price is still above SMA200, keeping the long-term structure supportive.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
+    },
+    {
+     "code": "MOM_MACD_BELOW_SIGNAL",
+     "component": "momentum",
+     "confidence": null,
+     "evidence_id": "1ed390cfce30",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": -6,
+     "polarity": "risk",
+     "source": "technical",
+     "text": "MACD has rolled under the signal line and momentum is softer.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
+    },
+    {
+     "code": "MOM_RSI_HEALTHY",
+     "component": "momentum",
+     "confidence": null,
+     "evidence_id": "9b275f3093de",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 10,
+     "polarity": "reason",
+     "source": "technical",
+     "text": "RSI remains in a healthy range without obvious overheating.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 55.33
+    },
+    {
+     "code": "RS_BROAD_OUTPERFORM",
+     "component": "relative_strength_broad",
+     "confidence": null,
+     "evidence_id": "339d51372b65",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 6,
+     "polarity": "reason",
+     "source": "technical",
+     "text": "TSLA is outperforming SPY over the last 20 sessions.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 3.11
+    },
+    {
+     "code": "VOL_ABOVE_20D",
+     "component": "volume",
+     "confidence": null,
+     "evidence_id": "e45e257057f0",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 10,
+     "polarity": "reason",
+     "source": "technical",
+     "text": "Volume is clearly above the 20-day average, supporting signal confirmation.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 1.52
+    },
+    {
+     "code": "VOLOPT_BASELINE",
+     "component": "volatility_options",
+     "confidence": null,
+     "evidence_id": "78d9ea075a9e",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 5.0,
+     "polarity": "info",
+     "source": "technical",
+     "text": "Volatility/options baseline.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
+    },
+    {
+     "code": "OPT_IV_HIGH",
+     "component": "volatility_options",
+     "confidence": null,
+     "evidence_id": "4b586494229a",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-20T23:47:15.989386+00:00",
+     "points": -8,
+     "polarity": "risk",
+     "source": "options",
+     "text": "Implied volatility is elevated, pointing to heavier event risk.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 1.052
+    },
+    {
+     "code": "OPT_PC_SUPPORTIVE",
+     "component": "volatility_options",
+     "confidence": null,
+     "evidence_id": "342d58148f8d",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-20T23:47:15.989386+00:00",
+     "points": 4,
+     "polarity": "reason",
+     "source": "options",
+     "text": "Put/Call volume is supportive of a more constructive bias.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 0.69
+    },
+    {
+     "code": "NEWS_COVERAGE",
+     "component": "news_sentiment",
+     "confidence": null,
+     "evidence_id": "665a5a4ff9de",
+     "method": "deterministic_rule",
+     "observed_at": null,
+     "points": 2,
+     "polarity": "info",
+     "source": "news",
+     "text": "Recent news coverage exists.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 8
+    },
+    {
+     "code": "DISC_EXTENDED_MA5",
+     "component": "discipline",
+     "confidence": null,
+     "evidence_id": "b6e91a0c35c1",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": -8,
+     "polarity": "risk",
+     "source": "technical",
+     "text": "Price is too extended above MA5 and chasing becomes harder to justify.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 5.64
+    },
+    {
+     "code": "SECTOR_QQQ_TAILWIND",
+     "component": "sector_resonance",
+     "confidence": null,
+     "evidence_id": "a556e05bc189",
+     "method": "deterministic_rule",
+     "observed_at": null,
+     "points": 3,
+     "polarity": "reason",
+     "source": "market",
+     "text": "QQQ remains constructive, which helps growth exposure.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 5.09
+    },
+    {
+     "code": "FUND_RECO_BUY",
+     "component": "event_risk",
+     "confidence": null,
+     "evidence_id": "3c9bf41fcac4",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-20T23:47:15.487640+00:00",
+     "points": 4,
+     "polarity": "info",
+     "source": "fundamental",
+     "text": "Street consensus leans buy.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": "buy"
+    },
+    {
+     "code": "FUND_REVENUE_NEGATIVE",
+     "component": "event_risk",
+     "confidence": null,
+     "evidence_id": "2c536a41cb2a",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-20T23:47:15.487640+00:00",
+     "points": -4,
+     "polarity": "risk",
+     "source": "fundamental",
+     "text": "Revenue growth is negative and the fundamental impulse needs more proof.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": -0.002
+    },
+    {
+     "code": "MARKET_ENV_SCORE",
+     "component": "market_environment",
+     "confidence": null,
+     "evidence_id": "e2a1f8d51d02",
+     "method": "deterministic_rule",
+     "observed_at": null,
+     "points": 14.94,
+     "polarity": "info",
+     "source": "market",
+     "text": "Market-environment score (clipped).",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 14.94
+    },
+    {
+     "code": "BASE_SCORE",
+     "component": "base",
+     "confidence": null,
+     "evidence_id": "13397f87dccf",
+     "method": "deterministic_rule",
+     "observed_at": "2026-12-18T00:00:00-05:00",
+     "points": 35.0,
+     "polarity": "info",
+     "source": "technical",
+     "text": "Base score.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
+    }
+   ],
+   "is_actionable": true,
+   "last_price": 393.329987,
+   "market_evidence": [
+    "TSLA is outperforming SPY over the last 20 sessions.",
+    "QQQ remains constructive, which helps growth exposure."
+   ],
+   "plan": {
+    "cancel": "Close back below SMA20 or the market filter flips risk-off.",
+    "entry_high": 397.949914,
+    "entry_low": 393.329987,
+    "entry_zone": "$393.33 - $397.95",
+    "max_loss_pct": 0.5,
+    "position_pct": 5.35,
+    "rr": 1.5,
+    "stop": "$358.68",
+    "stop_price": 358.680529,
+    "target1": 451.079082,
+    "target2": 488.038503,
+    "targets": "$451.08 / $488.04",
+    "trigger": "Breakout closes near the 20-day high with intraday volume holding above 1.1x."
+   },
+   "portfolio_decision": "approved",
+   "portfolio_reason": "Approved as the best-ranked auto growth setup within risk budget.",
+   "position_context": "open position, 35.84%, 3 shares, cost $383.89",
+   "rank": 5,
+   "rating": "Buy",
+   "raw_score": 93.94,
+   "reasons": [
+    "Price remains above SMA20 and SMA50, keeping the intermediate trend constructive.",
+    "Price is still above SMA200, keeping the long-term structure supportive.",
+    "RSI remains in a healthy range without obvious overheating.",
+    "TSLA is outperforming SPY over the last 20 sessions.",
+    "Volume is clearly above the 20-day average, supporting signal confirmation.",
+    "Put/Call volume is supportive of a more constructive bias.",
+    "QQQ remains constructive, which helps growth exposure."
+   ],
+   "risks": [
+    "MACD has rolled under the signal line and momentum is softer.",
+    "Implied volatility is elevated, pointing to heavier event risk.",
+    "Price is too extended above MA5 and chasing becomes harder to justify.",
+    "Revenue growth is negative and the fundamental impulse needs more proof."
+   ],
+   "score": 94,
+   "setup_type": "breakout_entry",
+   "signal_type": "突破入场",
+   "suggested_posture": "hold-context",
+   "suppressed_by": [],
+   "symbol": "TSLA",
+   "validation_warnings": []
+  },
+  {
    "action": "WATCH",
    "bear_case": [
     "ATR as a percent of price is elevated, so position size should stay tighter.",
@@ -1511,10 +1468,10 @@
     "event_risk": 4.0,
     "market_environment": 14.94,
     "momentum": 22.0,
-    "news_sentiment": 2.0,
+    "news_sentiment": 10.0,
     "relative_strength_broad": 0.0,
     "relative_strength_sector": 0.0,
-    "sector_resonance": 4.0,
+    "sector_resonance": 0.0,
     "trend": 16.0,
     "volatility_options": -5.0,
     "volume": 0.0
@@ -1535,7 +1492,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1550,7 +1507,7 @@
      "source": "technical",
      "text": "Price is still above SMA200, keeping the long-term structure supportive.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1565,7 +1522,7 @@
      "source": "technical",
      "text": "MACD is above signal and the histogram is expanding, showing improving momentum.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1580,7 +1537,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 57.64
     },
     {
@@ -1595,23 +1552,23 @@
      "source": "technical",
      "text": "20-session performance is roughly in line with SPY.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 2.89
     },
     {
-     "code": "RS_SECTOR_NEUTRAL",
+     "code": "RS_SECTOR_UNAVAILABLE",
      "component": "relative_strength_sector",
      "confidence": null,
-     "evidence_id": "683b21d7a7af",
+     "evidence_id": "66cc1a8f7d0a",
      "method": "deterministic_rule",
      "observed_at": null,
-     "points": 0.0,
+     "points": null,
      "polarity": "info",
      "source": "market",
-     "text": "20-session performance is roughly in line with SMH.",
+     "text": "Sector benchmark SMH data unavailable; no sector-relative scoring.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": -0.33
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": null
     },
     {
      "code": "VOLOPT_BASELINE",
@@ -1625,7 +1582,7 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1640,23 +1597,23 @@
      "source": "technical",
      "text": "ATR as a percent of price is elevated, so position size should stay tighter.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 7.15
     },
     {
      "code": "OPT_IV_HIGH",
      "component": "volatility_options",
      "confidence": null,
-     "evidence_id": "b72d2d53a48d",
+     "evidence_id": "cb0509dff5cc",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.560032+00:00",
+     "observed_at": "2026-12-20T23:47:15.946111+00:00",
      "points": -8,
      "polarity": "risk",
      "source": "options",
      "text": "Implied volatility is elevated, pointing to heavier event risk.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.821
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 1.006
     },
     {
      "code": "OPT_PC_SUPPORTIVE",
@@ -1664,14 +1621,29 @@
      "confidence": null,
      "evidence_id": "342d58148f8d",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.560032+00:00",
+     "observed_at": "2026-12-20T23:47:15.946111+00:00",
      "points": 4,
      "polarity": "reason",
      "source": "options",
      "text": "Put/Call volume is supportive of a more constructive bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 0.69
+    },
+    {
+     "code": "NEWS_SENT_POSITIVE",
+     "component": "news_sentiment",
+     "confidence": null,
+     "evidence_id": "6be93409c339",
+     "method": "deterministic_rule",
+     "observed_at": null,
+     "points": 8,
+     "polarity": "reason",
+     "source": "news",
+     "text": "Headline and social sentiment remain constructive.",
+     "threshold": null,
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 0.208
     },
     {
      "code": "NEWS_COVERAGE",
@@ -1685,7 +1657,7 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 7
     },
     {
@@ -1700,23 +1672,8 @@
      "source": "technical",
      "text": "Price is too extended above MA5 and chasing becomes harder to justify.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 11.55
-    },
-    {
-     "code": "SECTOR_BENCH_STRONG",
-     "component": "sector_resonance",
-     "confidence": null,
-     "evidence_id": "3fd328949f14",
-     "method": "deterministic_rule",
-     "observed_at": null,
-     "points": 4,
-     "polarity": "reason",
-     "source": "market",
-     "text": "SMH sector strength is supporting follow-through.",
-     "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 5.17
     },
     {
      "code": "FUND_RECO_BUY",
@@ -1724,13 +1681,13 @@
      "confidence": null,
      "evidence_id": "f823ae828d1e",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:08.416006+00:00",
+     "observed_at": "2026-12-20T23:47:15.520928+00:00",
      "points": 4,
      "polarity": "info",
      "source": "fundamental",
      "text": "Street consensus leans buy.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": "strong_buy"
     },
     {
@@ -1745,7 +1702,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -1760,14 +1717,13 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
    "is_actionable": false,
    "last_price": 512.840027,
    "market_evidence": [
-    "SMH sector strength is supporting follow-through.",
     "VIX 未进入高压区，风险偏好尚可"
    ],
    "plan": {
@@ -1790,21 +1746,21 @@
    "position_context": "No open position.",
    "rank": 6,
    "rating": "Hold",
-   "raw_score": 84.94,
+   "raw_score": 88.94,
    "reasons": [
     "Price still holds above SMA20, but trend strength needs more proof.",
     "Price is still above SMA200, keeping the long-term structure supportive.",
     "MACD is above signal and the histogram is expanding, showing improving momentum.",
     "RSI remains in a healthy range without obvious overheating.",
     "Put/Call volume is supportive of a more constructive bias.",
-    "SMH sector strength is supporting follow-through."
+    "Headline and social sentiment remain constructive."
    ],
    "risks": [
     "ATR as a percent of price is elevated, so position size should stay tighter.",
     "Implied volatility is elevated, pointing to heavier event risk.",
     "Price is too extended above MA5 and chasing becomes harder to justify."
    ],
-   "score": 85,
+   "score": 89,
    "setup_type": "hold_watch",
    "signal_type": "持有观察",
    "suggested_posture": "monitor-only",
@@ -1852,7 +1808,7 @@
      "source": "technical",
      "text": "Price still holds above SMA20, but trend strength needs more proof.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1867,7 +1823,7 @@
      "source": "technical",
      "text": "MACD is above signal and the histogram is expanding, showing improving momentum.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1882,7 +1838,7 @@
      "source": "technical",
      "text": "RSI remains in a healthy range without obvious overheating.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 48.68
     },
     {
@@ -1897,7 +1853,7 @@
      "source": "technical",
      "text": "INTC is outperforming SPY over the last 20 sessions.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 3.59
     },
     {
@@ -1912,7 +1868,7 @@
      "source": "technical",
      "text": "Volume is modestly above average.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 1.38
     },
     {
@@ -1927,7 +1883,7 @@
      "source": "technical",
      "text": "Volatility/options baseline.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     },
     {
@@ -1942,23 +1898,23 @@
      "source": "technical",
      "text": "ATR as a percent of price is elevated, so position size should stay tighter.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 6.98
     },
     {
      "code": "OPT_IV_HIGH",
      "component": "volatility_options",
      "confidence": null,
-     "evidence_id": "273c3ddc3d50",
+     "evidence_id": "e2491445af12",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.512423+00:00",
+     "observed_at": "2026-12-20T23:47:20.713191+00:00",
      "points": -8,
      "polarity": "risk",
      "source": "options",
      "text": "Implied volatility is elevated, pointing to heavier event risk.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
-     "value": 0.818
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
+     "value": 0.896
     },
     {
      "code": "OPT_PC_SUPPORTIVE",
@@ -1966,13 +1922,13 @@
      "confidence": null,
      "evidence_id": "89c44a50ecad",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.512423+00:00",
+     "observed_at": "2026-12-20T23:47:20.713191+00:00",
      "points": 4,
      "polarity": "reason",
      "source": "options",
      "text": "Put/Call volume is supportive of a more constructive bias.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 0.52
     },
     {
@@ -1987,7 +1943,7 @@
      "source": "news",
      "text": "Recent news coverage exists.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 8
     },
     {
@@ -2002,7 +1958,7 @@
      "source": "technical",
      "text": "Price is too extended above MA5 and chasing becomes harder to justify.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 7.21
     },
     {
@@ -2011,13 +1967,13 @@
      "confidence": null,
      "evidence_id": "3c9bf41fcac4",
      "method": "deterministic_rule",
-     "observed_at": "2026-12-19T23:22:12.391156+00:00",
+     "observed_at": "2026-12-20T23:47:20.398490+00:00",
      "points": 4,
      "polarity": "info",
      "source": "fundamental",
      "text": "Street consensus leans buy.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": "buy"
     },
     {
@@ -2032,7 +1988,7 @@
      "source": "market",
      "text": "Market-environment score (clipped).",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": 14.94
     },
     {
@@ -2047,7 +2003,7 @@
      "source": "technical",
      "text": "Base score.",
      "threshold": null,
-     "timestamp": "2026-12-20T10:22:07.492652+11:00",
+     "timestamp": "2026-12-21T10:47:13.750473+11:00",
      "value": null
     }
    ],
@@ -2072,8 +2028,8 @@
     "targets": "$71.62 / $79.83",
     "trigger": "Breakout closes near the 20-day high with intraday volume holding above 1.1x."
    },
-   "portfolio_decision": "approved",
-   "portfolio_reason": "Approved as the best-ranked general setup within risk budget.",
+   "portfolio_decision": "deferred",
+   "portfolio_reason": "Deferred because the daily approval limit is already full.",
    "position_context": "No open position.",
    "rank": 7,
    "rating": "Buy",
@@ -2105,10 +2061,10 @@
  "schema_version": 3,
  "summary": {
   "approved": 3,
-  "deferred": 0,
+  "deferred": 1,
   "rejected": 0,
   "risk_actions": 0,
   "trading_posture": "Selective execution",
-  "watchlist": 4
+  "watchlist": 3
  }
 }
