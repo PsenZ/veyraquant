@@ -66,16 +66,16 @@
         "channel": "entry",
         "identity_hash": "636d2c95269d",
         "plan": {
-          "entry_zone": "$58.80 - $59.83",
+          "entry_zone": "$59.20 - $60.21",
           "max_loss_pct": 0.5,
-          "position_pct": 3.61,
-          "stop": "$51.11",
-          "targets": "$71.62 / $79.83"
+          "position_pct": 3.71,
+          "stop": "$51.66",
+          "targets": "$71.77 / $79.82"
         },
         "reason": "signal_materially_changed",
-        "score": 81,
-        "sent_at": "2026-12-19T10:50:41.196116+11:00",
-        "signal_hash": "9beb586f8bc4"
+        "score": 77,
+        "sent_at": "2026-12-22T13:48:04.367982+11:00",
+        "signal_hash": "de1f7ee9c52e"
       }
     },
     "MSFT": {
@@ -110,17 +110,18 @@
       },
       "pullback_add": {
         "channel": "entry",
+        "identity_hash": "974aa21e9d3f",
         "plan": {
-          "entry_zone": "$1026.29 - $1072.95",
+          "entry_zone": "$710.23 - $741.29",
           "max_loss_pct": 0.5,
-          "position_pct": 2.81,
-          "stop": "$862.98",
-          "targets": "$1329.59 / $1516.24"
+          "position_pct": 2.92,
+          "stop": "$601.50",
+          "targets": "$912.15 / $1036.41"
         },
-        "reason": "signal_changed",
+        "reason": "signal_materially_changed",
         "score": 100,
-        "sent_at": "2026-07-01T04:22:14.637863+10:00",
-        "signal_hash": "39288e4c5ae9"
+        "sent_at": "2026-12-22T13:48:04.367982+11:00",
+        "signal_hash": "ba95fb0c5463"
       }
     },
     "NOK": {
@@ -267,16 +268,16 @@
         "channel": "entry",
         "identity_hash": "a4b314ff2229",
         "plan": {
-          "entry_zone": "$146.27 - $149.74",
+          "entry_zone": "$137.82 - $141.49",
           "max_loss_pct": 0.5,
-          "position_pct": 5.33,
-          "stop": "$134.13",
-          "targets": "$168.82 / $182.69"
+          "position_pct": 4.77,
+          "stop": "$125.00",
+          "targets": "$161.63 / $176.28"
         },
         "reason": "signal_materially_changed",
-        "score": 100,
-        "sent_at": "2026-09-25T09:22:08.610823+10:00",
-        "signal_hash": "80fc6d6efca1"
+        "score": 99,
+        "sent_at": "2026-12-22T13:48:04.367982+11:00",
+        "signal_hash": "345b85fa7ce4"
       }
     },
     "TSLA": {
