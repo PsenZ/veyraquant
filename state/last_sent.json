@@ -66,16 +66,16 @@
         "channel": "entry",
         "identity_hash": "636d2c95269d",
         "plan": {
-          "entry_zone": "$59.20 - $60.21",
+          "entry_zone": "$56.87 - $57.87",
           "max_loss_pct": 0.5,
-          "position_pct": 3.71,
-          "stop": "$51.66",
-          "targets": "$71.77 / $79.82"
+          "position_pct": 3.58,
+          "stop": "$49.36",
+          "targets": "$69.38 / $77.39"
         },
         "reason": "signal_materially_changed",
-        "score": 77,
-        "sent_at": "2026-12-22T13:48:04.367982+11:00",
-        "signal_hash": "de1f7ee9c52e"
+        "score": 68,
+        "sent_at": "2026-12-23T11:40:07.549148+11:00",
+        "signal_hash": "cfc9d4b81e05"
       }
     },
     "MSFT": {
@@ -112,16 +112,16 @@
         "channel": "entry",
         "identity_hash": "974aa21e9d3f",
         "plan": {
-          "entry_zone": "$710.23 - $741.29",
+          "entry_zone": "$713.71 - $744.42",
           "max_loss_pct": 0.5,
-          "position_pct": 2.92,
-          "stop": "$601.50",
-          "targets": "$912.15 / $1036.41"
+          "position_pct": 2.97,
+          "stop": "$606.23",
+          "targets": "$913.32 / $1036.16"
         },
         "reason": "signal_materially_changed",
-        "score": 100,
-        "sent_at": "2026-12-22T13:48:04.367982+11:00",
-        "signal_hash": "ba95fb0c5463"
+        "score": 99,
+        "sent_at": "2026-12-23T11:40:07.549148+11:00",
+        "signal_hash": "614c0bdf1d64"
       }
     },
     "NOK": {
@@ -268,16 +268,16 @@
         "channel": "entry",
         "identity_hash": "a4b314ff2229",
         "plan": {
-          "entry_zone": "$137.82 - $141.49",
+          "entry_zone": "$138.70 - $142.31",
           "max_loss_pct": 0.5,
-          "position_pct": 4.77,
-          "stop": "$125.00",
-          "targets": "$161.63 / $176.28"
+          "position_pct": 4.87,
+          "stop": "$126.09",
+          "targets": "$162.12 / $176.54"
         },
         "reason": "signal_materially_changed",
-        "score": 99,
-        "sent_at": "2026-12-22T13:48:04.367982+11:00",
-        "signal_hash": "345b85fa7ce4"
+        "score": 88,
+        "sent_at": "2026-12-23T11:40:07.549148+11:00",
+        "signal_hash": "28c615856b8d"
       }
     },
     "TSLA": {
@@ -314,8 +314,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-22",
-    "sent_at": "2026-12-22T13:20:33.361234+11:00"
+    "date": "2026-12-23",
+    "sent_at": "2026-12-23T11:40:07.549148+11:00"
   },
   "version": 2
 }
