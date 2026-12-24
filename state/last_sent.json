@@ -66,16 +66,16 @@
         "channel": "entry",
         "identity_hash": "636d2c95269d",
         "plan": {
-          "entry_zone": "$56.87 - $57.87",
+          "entry_zone": "$58.00 - $58.98",
           "max_loss_pct": 0.5,
-          "position_pct": 3.58,
-          "stop": "$49.36",
-          "targets": "$69.38 / $77.39"
+          "position_pct": 3.72,
+          "stop": "$50.62",
+          "targets": "$70.29 / $78.16"
         },
         "reason": "signal_materially_changed",
-        "score": 68,
-        "sent_at": "2026-12-23T11:40:07.549148+11:00",
-        "signal_hash": "cfc9d4b81e05"
+        "score": 85,
+        "sent_at": "2026-12-24T11:41:20.266786+11:00",
+        "signal_hash": "b1783d1b2577"
       }
     },
     "MSFT": {
@@ -112,16 +112,16 @@
         "channel": "entry",
         "identity_hash": "974aa21e9d3f",
         "plan": {
-          "entry_zone": "$713.71 - $744.42",
+          "entry_zone": "$721.46 - $750.80",
           "max_loss_pct": 0.5,
-          "position_pct": 2.97,
-          "stop": "$606.23",
-          "targets": "$913.32 / $1036.16"
+          "position_pct": 3.14,
+          "stop": "$618.77",
+          "targets": "$912.18 / $1029.54"
         },
         "reason": "signal_materially_changed",
-        "score": 99,
-        "sent_at": "2026-12-23T11:40:07.549148+11:00",
-        "signal_hash": "614c0bdf1d64"
+        "score": 100,
+        "sent_at": "2026-12-24T11:41:20.266786+11:00",
+        "signal_hash": "54c6244b6749"
       }
     },
     "NOK": {
@@ -144,16 +144,16 @@
         "channel": "entry",
         "identity_hash": "7a13ebd61dbe",
         "plan": {
-          "entry_zone": "$10.24 - $10.48",
+          "entry_zone": "$7.80 - $7.97",
           "max_loss_pct": 0.5,
-          "position_pct": 5.35,
-          "stop": "$9.39",
-          "targets": "$11.81 / $12.78"
+          "position_pct": 5.77,
+          "stop": "$7.20",
+          "targets": "$8.90 / $9.59"
         },
         "reason": "signal_materially_changed",
         "score": 100,
-        "sent_at": "2026-09-26T09:28:00.296651+10:00",
-        "signal_hash": "1d36b1ac3b26"
+        "sent_at": "2026-12-24T11:41:20.266786+11:00",
+        "signal_hash": "209265887c9c"
       }
     },
     "NVDA": {
@@ -314,8 +314,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-23",
-    "sent_at": "2026-12-23T11:40:07.549148+11:00"
+    "date": "2026-12-24",
+    "sent_at": "2026-12-24T11:41:20.266786+11:00"
   },
   "version": 2
 }
