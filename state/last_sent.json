@@ -144,16 +144,16 @@
         "channel": "entry",
         "identity_hash": "7a13ebd61dbe",
         "plan": {
-          "entry_zone": "$7.80 - $7.97",
+          "entry_zone": "$7.85 - $8.01",
           "max_loss_pct": 0.5,
-          "position_pct": 5.77,
-          "stop": "$7.20",
-          "targets": "$8.90 / $9.59"
+          "position_pct": 6.09,
+          "stop": "$7.28",
+          "targets": "$8.91 / $9.56"
         },
         "reason": "signal_materially_changed",
         "score": 100,
-        "sent_at": "2026-12-24T11:41:20.266786+11:00",
-        "signal_hash": "209265887c9c"
+        "sent_at": "2026-12-25T11:36:12.072561+11:00",
+        "signal_hash": "fba0b7e89dfe"
       }
     },
     "NVDA": {
@@ -206,16 +206,16 @@
         "channel": "entry",
         "identity_hash": "616723cb16a8",
         "plan": {
-          "entry_zone": "$697.25 - $704.34",
-          "max_loss_pct": 0.4,
+          "entry_zone": "$652.17 - $660.07",
+          "max_loss_pct": 0.48,
           "position_pct": 10.0,
-          "stop": "$672.43",
-          "targets": "$743.34 / $771.71"
+          "stop": "$624.54",
+          "targets": "$703.49 / $735.07"
         },
         "reason": "signal_materially_changed",
         "score": 100,
-        "sent_at": "2026-08-11T07:21:27.049501+10:00",
-        "signal_hash": "7387ce7eac0f"
+        "sent_at": "2026-12-25T11:36:12.072561+11:00",
+        "signal_hash": "b7ff5d0c660d"
       }
     },
     "SMH": {
@@ -314,8 +314,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-24",
-    "sent_at": "2026-12-24T11:41:20.266786+11:00"
+    "date": "2026-12-25",
+    "sent_at": "2026-12-25T11:36:12.072561+11:00"
   },
   "version": 2
 }
