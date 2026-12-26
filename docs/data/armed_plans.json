@@ -73,10 +73,10 @@
    "triggered_at": null
   },
   {
-   "created_date": "2026-12-24",
+   "created_date": "2026-12-25",
    "entry_high": 8.0109,
    "entry_low": 7.8481,
-   "expires_date": "2026-12-28",
+   "expires_date": "2026-12-29",
    "max_loss_pct": 0.5,
    "note": "Approved as the best-ranked general setup within risk budget.",
    "plan_kind": "add",
@@ -91,10 +91,10 @@
    "triggered_at": null
   },
   {
-   "created_date": "2026-12-24",
-   "entry_high": 660.0672,
-   "entry_low": 652.1719,
-   "expires_date": "2026-12-28",
+   "created_date": "2026-12-25",
+   "entry_high": 660.0675,
+   "entry_low": 652.1716,
+   "expires_date": "2026-12-29",
    "max_loss_pct": 0.48,
    "note": "Approved as the best-ranked mega growth setup within risk budget.",
    "plan_kind": "add",
@@ -102,10 +102,10 @@
    "score": 100,
    "setup_type": "pullback_add",
    "status": "armed",
-   "stop_price": 624.5381,
+   "stop_price": 624.536,
    "symbol": "QQQ",
-   "target1": 703.4916,
-   "target2": 735.073,
+   "target1": 703.4949,
+   "target2": 735.0784,
    "triggered_at": null
   }
  ]

@@ -150,9 +150,9 @@
           "stop": "$7.28",
           "targets": "$8.91 / $9.56"
         },
-        "reason": "signal_materially_changed",
+        "reason": "cooldown_elapsed",
         "score": 100,
-        "sent_at": "2026-12-25T11:36:12.072561+11:00",
+        "sent_at": "2026-12-26T11:28:08.159016+11:00",
         "signal_hash": "fba0b7e89dfe"
       }
     },
@@ -210,11 +210,11 @@
           "max_loss_pct": 0.48,
           "position_pct": 10.0,
           "stop": "$624.54",
-          "targets": "$703.49 / $735.07"
+          "targets": "$703.49 / $735.08"
         },
-        "reason": "signal_materially_changed",
+        "reason": "cooldown_elapsed",
         "score": 100,
-        "sent_at": "2026-12-25T11:36:12.072561+11:00",
+        "sent_at": "2026-12-26T11:28:08.159016+11:00",
         "signal_hash": "b7ff5d0c660d"
       }
     },
@@ -314,8 +314,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-25",
-    "sent_at": "2026-12-25T11:36:12.072561+11:00"
+    "date": "2026-12-26",
+    "sent_at": "2026-12-26T11:28:08.159016+11:00"
   },
   "version": 2
 }
