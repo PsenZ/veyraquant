@@ -136,9 +136,9 @@
           "targets": "$9.20 / $9.83"
         },
         "reason": "signal_materially_changed",
-        "score": 83,
-        "sent_at": "2026-12-29T14:10:13.231844+11:00",
-        "signal_hash": "e25ea929788d"
+        "score": 97,
+        "sent_at": "2026-12-29T14:53:55.434405+11:00",
+        "signal_hash": "4c1cb8ae5c2c"
       },
       "pullback_add": {
         "channel": "entry",
