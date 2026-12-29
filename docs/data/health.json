@@ -1,11 +1,11 @@
 {
- "alerts_sent": 0,
+ "alerts_sent": 1,
  "cache_hit_rate_pct": 0.0,
- "data_fetch_seconds": 9.04,
- "duration_seconds": 15.92,
+ "data_fetch_seconds": 10.08,
+ "duration_seconds": 32.29,
  "email_sent": true,
  "export_ok": true,
- "finished_at": "2026-12-28T00:10:15.119748+00:00",
+ "finished_at": "2026-12-29T03:10:45.524116+00:00",
  "health_schema_version": 1,
  "intraday_heartbeat": {
   "checked_plans": 3,
@@ -16,31 +16,10 @@
   "started_at": "2026-07-12T14:40:03+00:00",
   "transitions": 1
  },
- "run_id": "2026-12-28T00:09:59.198160+00:00",
+ "run_id": "2026-12-29T03:10:13.231918+00:00",
  "run_kind": "daily",
- "started_at": "2026-12-28T00:09:59.198160+00:00",
+ "started_at": "2026-12-29T03:10:13.231918+00:00",
  "symbols": [
-  {
-   "data_quality_level": "HIGH",
-   "intraday_freshness": "live",
-   "price_freshness": "live",
-   "symbol": "TSLA",
-   "warnings": 0
-  },
-  {
-   "data_quality_level": "HIGH",
-   "intraday_freshness": "live",
-   "price_freshness": "live",
-   "symbol": "NOK",
-   "warnings": 0
-  },
-  {
-   "data_quality_level": "HIGH",
-   "intraday_freshness": "live",
-   "price_freshness": "live",
-   "symbol": "QQQ",
-   "warnings": 0
-  },
   {
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
@@ -59,7 +38,21 @@
    "data_quality_level": "HIGH",
    "intraday_freshness": "live",
    "price_freshness": "live",
-   "symbol": "MU",
+   "symbol": "TSLA",
+   "warnings": 0
+  },
+  {
+   "data_quality_level": "HIGH",
+   "intraday_freshness": "live",
+   "price_freshness": "live",
+   "symbol": "QQQ",
+   "warnings": 0
+  },
+  {
+   "data_quality_level": "HIGH",
+   "intraday_freshness": "live",
+   "price_freshness": "live",
+   "symbol": "NOK",
    "warnings": 0
   },
   {
@@ -67,6 +60,13 @@
    "intraday_freshness": "live",
    "price_freshness": "live",
    "symbol": "INTC",
+   "warnings": 0
+  },
+  {
+   "data_quality_level": "HIGH",
+   "intraday_freshness": "live",
+   "price_freshness": "live",
+   "symbol": "MU",
    "warnings": 0
   }
  ],
